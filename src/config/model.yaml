@@ -1,0 +1,5 @@
+model:
+  name: "MLP"
+  input_size: 79
+  hidden_sizes: [128, 64, 32]
+  output_size: 1
